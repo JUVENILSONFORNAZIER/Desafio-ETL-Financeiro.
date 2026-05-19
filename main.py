@@ -3,9 +3,9 @@ import pandas as pd
 import google.generativeai as genai
 
 # ==========================================
-# CONFIGURAÇÃO DA IA (CHAVE DIRETA NO CÓDIGO)
+# CONFIGURAÇÃO DA IA (CONEXÃO SEGURA VIA AMBIENTE)
 # ==========================================
-GEMINI_API_KEY = "AIzaSyDjxKiLV_bm2Pf0OZ2OfUgrpVl45ijPk04"
+GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "SUA_API_KEY_AQUI")
 genai.configure(api_key=GEMINI_API_KEY)
 
 def gerar_insight_ia(nome, ativo, saldo):
