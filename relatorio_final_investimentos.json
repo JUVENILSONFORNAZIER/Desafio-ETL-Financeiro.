@@ -1,0 +1,107 @@
+[
+    {
+        "ID_Cliente":1,
+        "Nome":"Juvenilson Fornazier",
+        "Ativo_Interesse":"BTC",
+        "Saldo_Disponivel_BRL":250000.0,
+        "Insight_Consultor_IA":"Olá Juvenilson Fornazier, identifiquei seu interesse em BTC. Com seu saldo de R$ 250,000.00, recomendo monitorar os suportes gráficos hoje."
+    },
+    {
+        "ID_Cliente":2,
+        "Nome":"Carlos Henrique Silva",
+        "Ativo_Interesse":"PETR4",
+        "Saldo_Disponivel_BRL":85000.0,
+        "Insight_Consultor_IA":"Olá Carlos Henrique Silva, identifiquei seu interesse em PETR4. Com seu saldo de R$ 85,000.00, recomendo monitorar os suportes gráficos hoje."
+    },
+    {
+        "ID_Cliente":3,
+        "Nome":"Ana Beatriz Costa",
+        "Ativo_Interesse":"VALE3",
+        "Saldo_Disponivel_BRL":510000.0,
+        "Insight_Consultor_IA":"Olá Ana Beatriz Costa, identifiquei seu interesse em VALE3. Com seu saldo de R$ 510,000.00, recomendo monitorar os suportes gráficos hoje."
+    },
+    {
+        "ID_Cliente":4,
+        "Nome":"Mariana Souza",
+        "Ativo_Interesse":"ETH",
+        "Saldo_Disponivel_BRL":42000.0,
+        "Insight_Consultor_IA":"Olá Mariana Souza, identifiquei seu interesse em ETH. Com seu saldo de R$ 42,000.00, recomendo monitorar os suportes gráficos hoje."
+    },
+    {
+        "ID_Cliente":5,
+        "Nome":"Roberto Almeida Prado",
+        "Ativo_Interesse":"IVVB11",
+        "Saldo_Disponivel_BRL":120000.0,
+        "Insight_Consultor_IA":"Olá Roberto Almeida Prado, identifiquei seu interesse em IVVB11. Com seu saldo de R$ 120,000.00, recomendo monitorar os suportes gráficos hoje."
+    },
+    {
+        "ID_Cliente":6,
+        "Nome":"Juliana Mendes",
+        "Ativo_Interesse":"SOL",
+        "Saldo_Disponivel_BRL":15500.0,
+        "Insight_Consultor_IA":"Olá Juliana Mendes, identifiquei seu interesse em SOL. Com seu saldo de R$ 15,500.00, recomendo monitorar os suportes gráficos hoje."
+    },
+    {
+        "ID_Cliente":7,
+        "Nome":"Fernando Henrique Dias",
+        "Ativo_Interesse":"WEGE3",
+        "Saldo_Disponivel_BRL":95000.0,
+        "Insight_Consultor_IA":"Olá Fernando Henrique Dias, identifiquei seu interesse em WEGE3. Com seu saldo de R$ 95,000.00, recomendo monitorar os suportes gráficos hoje."
+    },
+    {
+        "ID_Cliente":8,
+        "Nome":"Patricia Antunes",
+        "Ativo_Interesse":"KNRI11",
+        "Saldo_Disponivel_BRL":65000.0,
+        "Insight_Consultor_IA":"Olá Patricia Antunes, identifiquei seu interesse em KNRI11. Com seu saldo de R$ 65,000.00, recomendo monitorar os suportes gráficos hoje."
+    },
+    {
+        "ID_Cliente":9,
+        "Nome":"Lucas Oliveira Martins",
+        "Ativo_Interesse":"BTC",
+        "Saldo_Disponivel_BRL":320000.0,
+        "Insight_Consultor_IA":"Olá Lucas Oliveira Martins, identifiquei seu interesse em BTC. Com seu saldo de R$ 320,000.00, recomendo monitorar os suportes gráficos hoje."
+    },
+    {
+        "ID_Cliente":10,
+        "Nome":"Gabriela Rocha",
+        "Ativo_Interesse":"USDBRL",
+        "Saldo_Disponivel_BRL":18000.0,
+        "Insight_Consultor_IA":"Olá Gabriela Rocha, identifiquei seu interesse em USDBRL. Com seu saldo de R$ 18,000.00, recomendo monitorar os suportes gráficos hoje."
+    },
+    {
+        "ID_Cliente":11,
+        "Nome":"Ricardo Augusto Santos",
+        "Ativo_Interesse":"ITUB4",
+        "Saldo_Disponivel_BRL":140000.0,
+        "Insight_Consultor_IA":"Olá Ricardo Augusto Santos, identifiquei seu interesse em ITUB4. Com seu saldo de R$ 140,000.00, recomendo monitorar os suportes gráficos hoje."
+    },
+    {
+        "ID_Cliente":12,
+        "Nome":"Beatriz Cavalcanti",
+        "Ativo_Interesse":"HGLG11",
+        "Saldo_Disponivel_BRL":73000.0,
+        "Insight_Consultor_IA":"Olá Beatriz Cavalcanti, identifiquei seu interesse em HGLG11. Com seu saldo de R$ 73,000.00, recomendo monitorar os suportes gráficos hoje."
+    },
+    {
+        "ID_Cliente":13,
+        "Nome":"Thiago Neves Ferreira",
+        "Ativo_Interesse":"MGLU3",
+        "Saldo_Disponivel_BRL":12500.0,
+        "Insight_Consultor_IA":"Olá Thiago Neves Ferreira, identifiquei seu interesse em MGLU3. Com seu saldo de R$ 12,500.00, recomendo monitorar os suportes gráficos hoje."
+    },
+    {
+        "ID_Cliente":14,
+        "Nome":"Larissa Melo Albuquerque",
+        "Ativo_Interesse":"BOVA11",
+        "Saldo_Disponivel_BRL":88000.0,
+        "Insight_Consultor_IA":"Olá Larissa Melo Albuquerque, identifiquei seu interesse em BOVA11. Com seu saldo de R$ 88,000.00, recomendo monitorar os suportes gráficos hoje."
+    },
+    {
+        "ID_Cliente":15,
+        "Nome":"Bruno de Souza Lima",
+        "Ativo_Interesse":"XPLG11",
+        "Saldo_Disponivel_BRL":55000.0,
+        "Insight_Consultor_IA":"Olá Bruno de Souza Lima, identifiquei seu interesse em XPLG11. Com seu saldo de R$ 55,000.00, recomendo monitorar os suportes gráficos hoje."
+    }
+]
